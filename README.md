@@ -1,5 +1,5 @@
 `applied scientist @ wayve` 🏄‍♂️
 
-`building a multimodal foundation model for embodied ai`
+`merging world models and vlas`
 
 `if not responding... probably 🌲🌲🦌🌲⛰️⛰️🏕️🌲🌲🐻🌲`
